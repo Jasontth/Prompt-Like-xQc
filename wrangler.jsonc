@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "promptlikexqc",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "routes": [
+    { "pattern": "promptlikexqc.com", "custom_domain": true },
+    { "pattern": "www.promptlikexqc.com", "custom_domain": true }
+  ]
+}
